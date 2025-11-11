@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>🎀 Laço Rosa</title>
+  <style>
+    /* Estilo geral */
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  color: #444;
+}
+
+.background {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(to right, #fbe3ec, #f9d9e4);
+  overflow-x: hidden;
+  position: relative;
+}
+
+/* Bolhas decorativas */
+.bubble {
+  position: absolute;
+  border-radius: 50%;
+  opacity: 0.4;
+  filter: blur(80px);
+  z-index: 0;
+}
+
+.bubble1 {
+  top: 150px;
+  right: -200px;
+  width: 600px;
+  height: 600px;
+  background: #f4b3ca;
+}
+
+.bubble2 {
+  bottom: -100px;
+  left: -150px;
+  width: 400px;
+  height: 400px;
+  background: #f9c8d8;
+}
+
+.bubble3 {
+  top: -100px;
+  left: 40%;
+  width: 250px;
+  height: 250px;
+  background: #f6bcd0;
+}
+
+/* Cabeçalho */
+header {
+  z-index: 10;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  padding: 20px 60px;
+  border-bottom: 2px solid #f7b8cd;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+header h1 {
+  color: #e85d8b;
+  font-size: 1.8rem;
+  font-weight: bold;
+}
+
+nav a {
+  margin-left: 25px;
+  text-decoration: none;
+  color: #666;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #e85d8b;
+}
+
+/* Conteúdo principal */
+main {
+  z-index: 10;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 60px 80px;
+  gap: 30px;
+}
+
+.info {
+  width: 100%;
+  max-width: 45%;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.card {
+  background: white;
+  border-radius: 20px;
+  padding: 25px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card h3 {
+  color: #e85d8b;
+  margin-bottom: 10px;
+}
+
+.card ul {
+  list-style: none;
+  padding: 0;
+  line-height: 1.6;
+}
+
+/* Gráfico */
+.grafico {
+  width: 100%;
+  max-width: 45%;
+  background: white;
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+  text-align: center;
+  transition: transform 0.3s;
+}
+
+.grafico:hover {
+  transform: translateY(-5px);
+}
+
+.grafico h3 {
+  color: #e85d8b;
+  margin-bottom: 20px;
+}
+
+.grafico img {
+  max-width: 100%;
+  border-radius: 12px;
+}
+
+/* Rodapé */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.6);
+  font-size: 0.9rem;
+  color: #666;
+  margin-top: auto;
+}
+
+  </style>
+</head>
+<body>
+  <div class="background">
+    <!-- Bolhas decorativas -->
+    <div class="bubble bubble1"></div>
+    <div class="bubble bubble2"></div>
+    <div class="bubble bubble3"></div>
+
+    <!-- Cabeçalho -->
+    <header>
+      <h1>🎀 LAÇO ROSA</h1>
+      <nav>
+        <a href="#">Sobre</a>
+        <a href="#">Prevenção e Sintomas</a>
+        <a href="#">Estatísticas</a>
+        <a href="#">Campanhas e Apoio</a>
+      </nav>
+    </header>
+
+    <!-- Conteúdo principal -->
+    <main>
+      <section class="info">
+        <div class="card">
+          <h3>🎗️ Dados Mundiais</h3>
+          <ul>
+            <li>• 2,3 milhões de novos casos por ano (OMS, 2023)</li>
+            <li>• 670 mil mortes registradas mundialmente</li>
+            <li>• Taxa média de sobrevivência em 5 anos: 90%</li>
+            <li>• Previsão de aumento de 38% até 2050</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>💗 Impacto</h3>
+          <ul>
+            <li>• Afeta 1 a cada 8 mulheres ao longo da vida</li>
+            <li>• Principal causa de morte por câncer em mulheres</li>
+            <li>• Mais comum entre 40 e 59 anos</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="grafico">
+        <h3>Distribuição dos Tipos de Câncer entre Mulheres (Brasil)</h3>
+        <img src="imagem.png" alt="Gráfico de pizza dos tipos de câncer" />
+      </section>
+    </main>
+
+    <!-- Rodapé -->
+    <footer>
+      © 2025 Laço Rosa — Conscientização e Prevenção
+    </footer>
+  </div>
+</body>
+</html>
